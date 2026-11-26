@@ -1,4 +1,4 @@
-# 👋 Hi there, I am Mandar Patil
+# 👋 Hi there, I'm Mandar Patil
 
 
 # 💫 About Me:
