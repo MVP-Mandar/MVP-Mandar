@@ -1,5 +1,8 @@
+# 👋 Hi there, I am Mandar Patil
+
+
 # 💫 About Me:
-👋 Hi, I'm a Data Analyst passionate about turning raw data into meaningful insights that support better decision-making. I enjoy exploring data, uncovering patterns, identifying trends, and translating findings into clear, actionable insights using SQL, Power BI, Excel  and Python.<br><br> I am passionate about helping businesses make sense of their data. I focus on transforming data into clear insights and interactive dashboards that help businesses understand their performance and make informed decisions.
+I'm a Data Analyst passionate about turning raw data into meaningful insights that support better decision-making. I enjoy exploring data, uncovering patterns, identifying trends, and translating findings into clear, actionable insights using SQL, Power BI, Excel  and Python.<br><br> I am passionate about helping businesses make sense of their data. I focus on transforming data into clear insights and interactive dashboards that help businesses understand their performance and make informed decisions.
 
 
 ## 🌐 Socials:
